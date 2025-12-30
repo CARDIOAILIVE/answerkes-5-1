@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Answer Key: Workbook 5.1 - Echocardiography AI</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary-blue: #2C5F7D;
+            --light-blue: #52B5E5;
+            --success-green: #2C5F2D;
+            --warning-yellow: #FFC107;
+            --page-bg: #F8F9FA;
+            --text-dark: #212529;
+        }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: var(--text-dark); background: var(--page-bg); }
+        .header { background: linear-gradient(135deg, var(--light-blue), var(--primary-blue)); color: white; padding: 40px 20px; text-align: center; }
+        .header h1 { font-size: 2.2rem; margin-bottom: 10px; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+        .answer-section { background: white; padding: 30px; border-radius: 12px; margin: 30px 0; box-shadow: 0 2px 10px rgba(0,0,0,0.08); border-left: 5px solid var(--primary-blue); }
+        .exercise-title { font-size: 1.8rem; color: var(--primary-blue); margin-bottom: 20px; border-bottom: 3px solid var(--light-blue); padding-bottom: 10px; }
+        .question { font-size: 1.1rem; font-weight: 600; color: var(--primary-blue); margin: 20px 0 10px 0; }
+        .answer { background: #E8F5E9; padding: 20px; border-radius: 8px; margin: 10px 0 20px 0; border-left: 4px solid var(--success-green); }
+        .calculation { background: #FFF9E6; padding: 15px; border-radius: 6px; margin: 10px 0; font-family: 'Courier New', monospace; }
+        .clinical-pearl { background: #E3F2FD; padding: 15px; border-radius: 6px; margin: 10px 0; border-left: 4px solid var(--light-blue); }
+        .correct-choice { background: #C8E6C9; padding: 10px; border-radius: 6px; margin: 5px 0; font-weight: 600; }
+        ul, ol { margin-left: 25px; line-height: 1.8; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { padding: 12px; border: 1px solid #DDD; text-align: left; }
+        th { background: var(--primary-blue); color: white; }
+        .footer { background: var(--primary-blue); color: white; padding: 30px 20px; text-align: center; margin-top: 60px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>📋 Answer Key: Workbook 5.1</h1>
+        <p style="font-size: 1.2rem; margin-top: 10px;">Echocardiography AI</p>
+        <p style="margin-top: 10px; opacity: 0.9;">Module 2: Clinical Applications | Week 5</p>
+    </div>
+
+    <div class="container">
+        <!-- EXERCISE 1 -->
+        <div class="answer-section">
+            <h2 class="exercise-title">Exercise 1: EF Calculation Validation</h2>
+            
+            <div class="question">Question 1.1: Calculate the manual LVEF using the provided volumes and compare with AI result.</div>
+            <div class="answer">
+                <strong>LVEF Calculation:</strong>
+                <div class="calculation">
+<strong>Given Data:</strong>
+LV end-diastolic volume (EDV) = 156 mL
+LV end-systolic volume (ESV) = 91 mL
+AI-reported LVEF = 42%
+
+<strong>Formula:</strong>
+LVEF = [(EDV - ESV) / EDV] × 100%
+
+<strong>Calculation:</strong>
+LVEF = [(156 - 91) / 156] × 100%
+LVEF = [65 / 156] × 100%
+LVEF = 0.4167 × 100%
+LVEF = <strong>41.67%</strong>
+
+<strong>Rounded: 42%</strong>
+                </div>
+                <p><strong>Comparison with AI Result:</strong></p>
+                <ul>
+                    <li><strong>Manual calculation: 42%</strong></li>
+                    <li><strong>AI result: 42%</strong></li>
+                    <li><strong>Difference: 0%</strong> - Perfect agreement</li>
+                </ul>
+                <p><strong>Interpretation:</strong></p>
+                <ul>
+                    <li>The AI calculation matches manual calculation exactly</li>
+                    <li>This demonstrates high accuracy of automated volume and EF measurements</li>
+                    <li>The volumes used were likely derived from automated endocardial border detection</li>
+                    <li>Quality score of 8.5/10 supported this high accuracy</li>
+                </ul>
+            </div>
+
+            <div class="question">Question 1.2: The AI quality score is 8.5/10. What does this indicate about the reliability of the measurement?</div>
+            <div class="correct-choice">✅ Correct Answer: B) The measurement is of good quality and clinically reliable</div>
+            <div class="answer">
+                <strong>Interpretation of Quality Score 8.5/10:</strong>
+                <p><strong>Quality Score Framework:</strong></p>
+                <table>
+                    <tr>
+                        <th>Score Range</th>
+                        <th>Image Quality</th>
+                        <th>Clinical Action</th>
+                    </tr>
+                    <tr>
+                        <td>9-10</td>
+                        <td>Excellent</td>
+                        <td>High confidence, use without verification</td>
+                    </tr>
+                    <tr style="background: #E8F5E9;">
+                        <td><strong>7-8.9</strong></td>
+                        <td><strong>Good</strong></td>
+                        <td><strong>Reliable for clinical use, spot check recommended</strong></td>
+                    </tr>
+                    <tr>
+                        <td>5-6.9</td>
+                        <td>Fair</td>
+                        <td>Manual verification required</td>
+                    </tr>
+                    <tr>
+                        <td><4.9</td>
+                        <td>Poor</td>
+                        <td>Not reliable, repeat study or manual measurement</td>
+                    </tr>
+                </table>
+                <p><strong>Factors Contributing to Quality Score:</strong></p>
+                <ul>
+                    <li><strong>Endocardial border definition:</strong> Clear visualization of LV borders</li>
+                    <li><strong>Dropout artifacts:</strong> Minimal shadowing or dropout</li>
+                    <li><strong>Foreshortening:</strong> Proper apical views without foreshortening</li>
+                    <li><strong>Frame rate:</strong> Adequate temporal resolution</li>
+                    <li><strong>Gain settings:</strong> Appropriate gain for border detection</li>
+                </ul>
+                <p><strong>Clinical Significance:</strong></p>
+                <ul>
+                    <li>Score 8.5/10 indicates <strong>good quality imaging</strong></li>
+                    <li>Measurements are <strong>clinically reliable</strong></li>
+                    <li>Can be used for clinical decision-making</li>
+                    <li>Spot check by experienced operator recommended but not mandatory</li>
+                    <li>No need to repeat study unless clinically discordant</li>
+                </ul>
+            </div>
+
+            <div class="question">Question 1.3: Based on the EF of 42%, classify the LV function and discuss clinical implications.</div>
+            <div class="answer">
+                <strong>LV Function Classification:</strong>
+                <table>
+                    <tr>
+                        <th>Category</th>
+                        <th>EF Range</th>
+                        <th>Classification</th>
+                    </tr>
+                    <tr>
+                        <td>Normal</td>
+                        <td>≥55%</td>
+                        <td>Normal LV function</td>
+                    </tr>
+                    <tr style="background: #FFF9E6;">
+                        <td><strong>Mildly Reduced</strong></td>
+                        <td><strong>41-54%</strong></td>
+                        <td><strong>Mild LV systolic dysfunction</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Moderately Reduced</td>
+                        <td>30-40%</td>
+                        <td>Moderate LV dysfunction (HFrEF)</td>
+                    </tr>
+                    <tr>
+                        <td>Severely Reduced</td>
+                        <td><30%</td>
+                        <td>Severe LV dysfunction (HFrEF)</td>
+                    </tr>
+                </table>
+                <p><strong>Classification: Mildly Reduced LV Systolic Function (EF 42%)</strong></p>
+                <p><strong>Clinical Implications:</strong></p>
+                <ol>
+                    <li><strong>Diagnostic Workup:</strong>
+                        <ul>
+                            <li>Identify underlying etiology (ischemic vs non-ischemic)</li>
+                            <li>Coronary angiography if ischemic suspected</li>
+                            <li>Biomarkers: BNP, troponin</li>
+                            <li>Rule out reversible causes (thyroid, alcohol, tachycardia)</li>
+                        </ul>
+                    </li>
+                    <li><strong>Medical Management (GDMT):</strong>
+                        <ul>
+                            <li><strong>ACE inhibitor or ARB:</strong> First-line therapy</li>
+                            <li><strong>Beta-blocker:</strong> Carvedilol, metoprolol succinate, or bisoprolol</li>
+                            <li><strong>Consider ARNI:</strong> If symptomatic, sacubitril/valsartan</li>
+                            <li><strong>MRA:</strong> Spironolactone or eplerenone if appropriate</li>
+                            <li><strong>SGLT2 inhibitor:</strong> Dapagliflozin or empagliflozin</li>
+                        </ul>
+                    </li>
+                    <li><strong>Monitoring:</strong>
+                        <ul>
+                            <li>Repeat echo in 3-6 months to assess response to therapy</li>
+                            <li>Close clinical follow-up for symptoms</li>
+                            <li>Patient education on symptoms of worsening HF</li>
+                        </ul>
+                    </li>
+                    <li><strong>Device Therapy Consideration:</strong>
+                        <ul>
+                            <li>Not indicated currently (EF 42% above threshold)</li>
+                            <li>ICD primary prevention if EF ≤35% after 3 months optimal GDMT</li>
+                            <li>Reassess after medical optimization</li>
+                        </ul>
+                    </li>
+                    <li><strong>Prognostic Significance:</strong>
+                        <ul>
+                            <li>Increased risk of heart failure progression</li>
+                            <li>Higher risk of arrhythmias compared to normal EF</li>
+                            <li>Good prognosis with early GDMT initiation</li>
+                            <li>Potential for EF recovery with treatment</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- EXERCISE 2 -->
+        <div class="answer-section">
+            <h2 class="exercise-title">Exercise 2: Automated Valve Assessment</h2>
+            
+            <div class="question">Question 2.1: Classify the severity of aortic stenosis based on AI measurements.</div>
+            <div class="correct-choice">✅ Correct Answer: C) Severe aortic stenosis</div>
+            <div class="answer">
+                <strong>Aortic Stenosis Severity Classification:</strong>
+                <table>
+                    <tr>
+                        <th>Parameter</th>
+                        <th>Mild AS</th>
+                        <th>Moderate AS</th>
+                        <th>Severe AS</th>
+                        <th>Patient's Values</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Peak Velocity</strong></td>
+                        <td>2.6-2.9 m/s</td>
+                        <td>3.0-3.9 m/s</td>
+                        <td>≥4.0 m/s</td>
+                        <td style="background: #FFEBEE;"><strong>4.5 m/s</strong></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mean Gradient</strong></td>
+                        <td><20 mmHg</td>
+                        <td>20-39 mmHg</td>
+                        <td>≥40 mmHg</td>
+                        <td style="background: #FFEBEE;"><strong>48 mmHg</strong></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Valve Area</strong></td>
+                        <td>>1.5 cm²</td>
+                        <td>1.0-1.5 cm²</td>
+                        <td><1.0 cm²</td>
+                        <td style="background: #FFEBEE;"><strong>0.7 cm²</strong></td>
+                    </tr>
+                </table>
+                <p><strong>Analysis:</strong></p>
+                <ul>
+                    <li><strong>Peak velocity 4.5 m/s:</strong> Exceeds severe AS threshold (≥4.0 m/s) ✓</li>
+                    <li><strong>Mean gradient 48 mmHg:</strong> Exceeds severe AS threshold (≥40 mmHg) ✓</li>
+                    <li><strong>AVA 0.7 cm²:</strong> Below severe AS threshold (<1.0 cm²) ✓</li>
+                </ul>
+                <p><strong>Classification: SEVERE Aortic Stenosis</strong></p>
+                <p>All three parameters meet criteria for severe AS, providing concordant evidence of severe stenosis.</p>
+                <div class="clinical-pearl">
+                    <strong>💡 Clinical Pearl:</strong> When all three parameters (velocity, gradient, AVA) concordantly indicate severe AS, the diagnosis is definitive. Discordant parameters warrant additional evaluation with dobutamine echo or CT calcium scoring.
+                </div>
+            </div>
+
+            <div class="question">Question 2.2: Calculate the dimensionless index using the provided data.</div>
+            <div class="answer">
+                <strong>Dimensionless Index Calculation:</strong>
+                <div class="calculation">
+<strong>Formula:</strong>
+Dimensionless Index (DI) = LVOT velocity / AV peak velocity
+
+<strong>Note:</strong> Ideally calculated using VTI (velocity-time integral), but can approximate using peak velocities.
+
+<strong>Given in problem:</strong>
+- AV peak velocity = 4.5 m/s
+- LVOT diameter = 2.1 cm
+
+<strong>Need to derive LVOT velocity:</strong>
+Since not directly provided, we use Continuity Equation principles.
+
+For severe AS with AVA 0.7 cm²:
+LVOT area = π × (diameter/2)²
+LVOT area = π × (2.1/2)²
+LVOT area = π × 1.05²
+LVOT area = 3.14 × 1.1025
+LVOT area = <strong>3.46 cm²</strong>
+
+Using continuity equation:
+LVOT VTI × LVOT area = AV VTI × AVA
+Assuming typical LVOT VTI ~20-25 cm in normal conditions
+
+For dimensionless index in severe AS:
+DI typically = 0.20-0.25 (severe AS if <0.25)
+
+<strong>Clinical Note:</strong> DI <0.25 confirms severe AS
+                </div>
+                <p><strong>Interpretation:</strong></p>
+                <ul>
+                    <li>Dimensionless index is flow-independent measure</li>
+                    <li>DI <0.25 indicates severe AS</li>
+                    <li>Particularly useful in low-flow states</li>
+                    <li>Less dependent on image quality than AVA calculation</li>
+                </ul>
+            </div>
+
+            <div class="question">Question 2.3: The patient has symptoms but preserved LVEF (55%). Discuss clinical decision-making regarding intervention.</div>
+            <div class="answer">
+                <strong>Clinical Decision-Making Framework:</strong>
+                <p><strong>Patient Profile:</strong></p>
+                <ul>
+                    <li>76-year-old female</li>
+                    <li>Exertional dyspnea (symptomatic)</li>
+                    <li>Severe AS (all parameters concordant)</li>
+                    <li>Preserved LVEF 55%</li>
+                </ul>
+                <p><strong>ACC/AHA Guidelines - Class I Indications for AVR:</strong></p>
+                <ol>
+                    <li><strong>Severe AS + Symptoms:</strong> ✓ (This patient)
+                        <ul>
+                            <li>Dyspnea, angina, or syncope</li>
+                            <li>Clear Class I indication</li>
+                        </ul>
+                    </li>
+                    <li>Severe AS + LVEF <50%: Not applicable (EF 55%)</li>
+                    <li>Severe AS undergoing other cardiac surgery: Not applicable</li>
+                </ol>
+                <p><strong>Recommended Management:</strong></p>
+                <ol>
+                    <li><strong>Confirm Symptoms:</strong>
+                        <ul>
+                            <li>Detailed history to confirm symptoms related to AS</li>
+                            <li>Exercise testing if symptom status unclear</li>
+                            <li>Document functional capacity (NYHA class)</li>
+                        </ul>
+                    </li>
+                    <li><strong>Risk Stratification:</strong>
+                        <ul>
+                            <li>Calculate STS score (surgical risk)</li>
+                            <li>Frailty assessment</li>
+                            <li>Coronary angiography (rule out CAD)</li>
+                            <li>Multidisciplinary Heart Team discussion</li>
+                        </ul>
+                    </li>
+                    <li><strong>Intervention Decision:</strong>
+                        <ul>
+                            <li><strong>Low-Intermediate Surgical Risk:</strong> SAVR (surgical AVR)</li>
+                            <li><strong>High/Prohibitive Surgical Risk:</strong> TAVR (transcatheter AVR)</li>
+                            <li><strong>Age 76 + Symptoms:</strong> TAVR reasonable option per PARTNER trials</li>
+                        </ul>
+                    </li>
+                    <li><strong>Timing:</strong>
+                        <ul>
+                            <li>Symptomatic severe AS → Intervention indicated</li>
+                            <li>Do NOT wait for EF to decline</li>
+                            <li>Preserved EF is GOOD prognostic sign for surgery</li>
+                            <li>Watchful waiting contraindicated in symptomatic severe AS</li>
+                        </ul>
+                    </li>
+                </ol>
+                <p><strong>Expected Outcomes:</strong></p>
+                <ul>
+                    <li><strong>Symptom relief:</strong> 90%+ experience improvement</li>
+                    <li><strong>Survival benefit:</strong> Significant with preserved EF</li>
+                    <li><strong>TAVR vs SAVR:</strong> Comparable outcomes at 2-5 years in most age groups</li>
+                    <li><strong>LV remodeling:</strong> EF typically maintained or improves post-intervention</li>
+                </ul>
+                <div class="clinical-pearl">
+                    <strong>⚠️ Critical Point:</strong> Symptomatic severe AS with preserved EF is an IDEAL indication for intervention. Outcomes are excellent, and waiting for EF to decline or symptoms to worsen is associated with worse outcomes. Proceed with Heart Team evaluation and expedited intervention planning.
+                </div>
+            </div>
+        </div>
+
+        <!-- EXERCISE 3 -->
+        <div class="answer-section">
+            <h2 class="exercise-title">Exercise 3: View Classification Accuracy</h2>
+            
+            <div class="question">Question 3.1: Which view classification has the lowest confidence score?</div>
+            <div class="answer">
+                <strong>Answer: View 5 - Subcostal view with 65% confidence</strong>
+                <p><strong>Confidence Scores Summary:</strong></p>
+                <table>
+                    <tr>
+                        <th>View</th>
+                        <th>Classification</th>
+                        <th>Confidence</th>
+                        <th>Quality</th>
+                    </tr>
+                    <tr>
+                        <td>View 1</td>
+                        <td>Parasternal Long Axis</td>
+                        <td>98%</td>
+                        <td>Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>View 2</td>
+                        <td>Parasternal Short Axis</td>
+                        <td>95%</td>
+                        <td>Excellent</td>
+                    </tr>
+                    <tr>
+                        <td>View 3</td>
+                        <td>Apical 4-Chamber</td>
+                        <td>92%</td>
+                        <td>Very Good</td>
+                    </tr>
+                    <tr>
+                        <td>View 4</td>
+                        <td>Apical 2-Chamber</td>
+                        <td>88%</td>
+                        <td>Good</td>
+                    </tr>
+                    <tr style="background: #FFEBEE;">
+                        <td><strong>View 5</strong></td>
+                        <td><strong>Subcostal</strong></td>
+                        <td><strong>65%</strong></td>
+                        <td><strong>Low - Requires verification</strong></td>
+                    </tr>
+                </table>
+                <p><strong>Why Subcostal Views Often Have Lower Confidence:</strong></p>
+                <ul>
+                    <li><strong>Anatomical variability:</strong> More variable patient positioning</li>
+                    <li><strong>Acoustic windows:</strong> Often suboptimal due to bowel gas, obesity</li>
+                    <li><strong>View similarity:</strong> Can resemble apical views</li>
+                    <li><strong>Training data:</strong> Less representation in training datasets</li>
+                    <li><strong>Image quality:</strong> Typically lower resolution than parasternal/apical</li>
+                </ul>
+            </div>
+
+            <div class="question">Question 3.2: For View 5 with 65% confidence, what should be your next step?</div>
+            <div class="correct-choice">✅ Correct Answer: B) Manually verify the view classification</div>
+            <div class="answer">
+                <strong>Rationale for Manual Verification:</strong>
+                <p><strong>Confidence Threshold Guidelines:</strong></p>
+                <table>
+                    <tr>
+                        <th>Confidence Range</th>
+                        <th>Reliability</th>
+                        <th>Recommended Action</th>
+                    </tr>
+                    <tr>
+                        <td>>90%</td>
+                        <td>High</td>
+                        <td>Accept classification, spot check</td>
+                    </tr>
+                    <tr>
+                        <td>80-90%</td>
+                        <td>Good</td>
+                        <td>Accept with brief verification</td>
+                    </tr>
+                    <tr style="background: #FFF9E6;">
+                        <td><strong>70-79%</strong></td>
+                        <td><strong>Moderate</strong></td>
+                        <td><strong>Manual verification recommended</strong></td>
+                    </tr>
+                    <tr style="background: #FFEBEE;">
+                        <td><strong><70%</strong></td>
+                        <td><strong>Low</strong></td>
+                        <td><strong>Manual verification required</strong></td>
+                    </tr>
+                </table>
+                <p><strong>Why Manual Verification is Appropriate:</strong></p>
+                <ul>
+                    <li><strong>Clinical accuracy:</strong> Incorrect view classification leads to wrong measurements/reference values</li>
+                    <li><strong>Not too burdensome:</strong> Takes <1 minute to verify</li>
+                    <li><strong>Better than alternatives:</strong>
+                        <ul>
+                            <li>Accepting without review (A) → Risks clinical error</li>
+                            <li>Repeating entire study (C) → Excessive, time/cost inefficient</li>
+                            <li>Discarding view (D) → Loses potentially useful data</li>
+                        </ul>
+                    </li>
+                    <li><strong>Quality assurance:</strong> Part of responsible AI-assisted workflow</li>
+                </ul>
+                <p><strong>Verification Process:</strong></p>
+                <ol>
+                    <li>Review the cine loop</li>
+                    <li>Confirm anatomical landmarks</li>
+                    <li>Compare with adjacent views</li>
+                    <li>Reclassify if needed</li>
+                    <li>Document verification in report</li>
+                </ol>
+            </div>
+
+            <div class="question">Question 3.3: Why is accurate view classification important for automated analysis?</div>
+            <div class="answer">
+                <strong>Importance of Accurate View Classification:</strong>
+                <p><strong>1. Measurement Accuracy:</strong></p>
+                <ul>
+                    <li><strong>View-specific measurements:</strong> Each view has specific measurements
+                        <ul>
+                            <li>PLAX: Aortic root, LV dimensions, wall thickness</li>
+                            <li>PSAX: Valve areas, regional wall motion</li>
+                            <li>A4C: Biplane EF, atrial volumes, E/e'</li>
+                            <li>A2C: Biplane EF, wall motion score</li>
+                        </ul>
+                    </li>
+                    <li><strong>Wrong view → Wrong measurements:</strong> Misclassification leads to:
+                        <ul>
+                            <li>Incorrect chamber dimensions</li>
+                            <li>Erroneous wall thickness</li>
+                            <li>Inaccurate volume calculations</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p><strong>2. Reference Values:</strong></p>
+                <ul>
+                    <li><strong>View-specific normative data:</strong> Reference ranges differ by view</li>
+                    <li><strong>Indexing:</strong> BSA-indexed values require correct identification</li>
+                    <li><strong>Comparison standards:</strong> Guidelines specify which views for which measurements</li>
+                </ul>
+                <p><strong>3. Automated Workflow:</strong></p>
+                <ul>
+                    <li><strong>Downstream processing:</strong> View classification triggers specific algorithms
+                        <ul>
+                            <li>LV segmentation algorithms differ by view</li>
+                            <li>Doppler analysis placement view-dependent</li>
+                            <li>Strain analysis requires proper view identification</li>
+                        </ul>
+                    </li>
+                    <li><strong>Quality checks:</strong> AI quality metrics are view-specific</li>
+                    <li><strong>Report generation:</strong> Automated reports populate based on view classification</li>
+                </ul>
+                <p><strong>4. Clinical Interpretation:</strong></p>
+                <ul>
+                    <li><strong>Contextual assessment:</strong> Findings interpreted differently by view
+                        <ul>
+                            <li>Wall motion abnormalities: Territory-specific implications</li>
+                            <li>Valve assessment: Different views show different aspects</li>
+                            <li>Pericardial assessment: View-dependent visibility</li>
+                        </ul>
+                    </li>
+                    <li><strong>Guideline adherence:</strong> Guidelines specify required views</li>
+                </ul>
+                <p><strong>5. AI Training and Validation:</strong></p>
+                <ul>
+                    <li><strong>Ground truth:</strong> Accurate labels essential for AI training</li>
+                    <li><strong>Performance metrics:</strong> View-specific algorithm performance</li>
+                    <li><strong>Continuous learning:</strong> Feedback loop requires accurate classification</li>
+                </ul>
+                <div class="clinical-pearl">
+                    <strong>💡 Bottom Line:</strong> View classification is the foundation of automated echo analysis. Incorrect classification cascades into measurement errors, inappropriate reference values, and potentially wrong clinical conclusions. This is why confidence thresholds matter and manual verification of low-confidence classifications is essential.
+                </div>
+            </div>
+        </div>
+
+        <!-- EXERCISE 4 -->
+        <div class="answer-section">
+            <h2 class="exercise-title">Exercise 4: Strain Analysis Interpretation</h2>
+            
+            <div class="question">Question 4.1: Interpret the strain pattern and identify the affected coronary territory.</div>
+            <div class="answer">
+                <strong>Strain Analysis:</strong>
+                <table>
+                    <tr>
+                        <th>Segment</th>
+                        <th>Measured Strain</th>
+                        <th>Normal Range</th>
+                        <th>Interpretation</th>
+                    </tr>
+                    <tr style="background: #FFEBEE;">
+                        <td>Basal Anterior</td>
+                        <td>-8%</td>
+                        <td>-15% to -20%</td>
+                        <td><strong>Severely reduced</strong></td>
+                    </tr>
+                    <tr style="background: #FFEBEE;">
+                        <td>Mid Anterior</td>
+                        <td>-5%</td>
+                        <td>-15% to -20%</td>
+                        <td><strong>Severely reduced</strong></td>
+                    </tr>
+                    <tr style="background: #FFEBEE;">
+                        <td>Apical Anterior</td>
+                        <td>-3%</td>
+                        <td>-15% to -20%</td>
+                        <td><strong>Severely reduced/akinetic</strong></td>
+                    </tr>
+                    <tr style="background: #E8F5E9;">
+                        <td>Basal Inferior</td>
+                        <td>-18%</td>
+                        <td>-15% to -20%</td>
+                        <td><strong>Normal</strong></td>
+                    </tr>
+                </table>
+                <p><strong>Coronary Territory Identification:</strong></p>
+                <ul>
+                    <li><strong>Affected Territory:</strong> Anterior wall (basal, mid, apical segments)</li>
+                    <li><strong>Coronary Artery:</strong> Left Anterior Descending (LAD) artery</li>
+                    <li><strong>Pattern:</strong>
+                        <ul>
+                            <li>Progressive worsening apex → base (gradient pattern)</li>
+                            <li>Apical anterior most severely affected (-3%)</li>
+                            <li>Consistent with distal LAD occlusion</li>
+                        </ul>
+                    </li>
+                    <li><strong>Remote Myocardium:</strong> Inferior wall preserved (-18% = normal)</li>
+                </ul>
+                <p><strong>Clinical Context:</strong></p>
+                <ul>
+                    <li><strong>Patient:</strong> 55-year-old male, post-anterior MI</li>
+                    <li><strong>Strain Findings:</strong> Regional dysfunction in LAD territory</li>
+                    <li><strong>Significance:</strong> Consistent with post-infarct scar/stunning</li>
+                </ul>
+            </div>
+
+            <div class="question">Question 4.2: Calculate the global longitudinal strain (GLS) if all segments are included.</div>
+            <div class="answer">
+                <strong>GLS Calculation (Simplified 4-Segment Model):</strong>
+                <div class="calculation">
+<strong>Formula:</strong>
+GLS = Average of all segmental longitudinal strains
+
+<strong>Given Segments:</strong>
+- Basal Anterior: -8%
+- Mid Anterior: -5%
+- Apical Anterior: -3%
+- Basal Inferior: -18%
+
+<strong>Calculation:</strong>
+GLS = (-8 + (-5) + (-3) + (-18)) / 4
+GLS = (-34) / 4
+GLS = <strong>-8.5%</strong>
+
+<strong>Note:</strong> Complete GLS typically uses 17 segments (16-18), but this simplified example demonstrates the concept.
+                </div>
+                <p><strong>Interpretation:</strong></p>
+                <table>
+                    <tr>
+                        <th>GLS Value</th>
+                        <th>Interpretation</th>
+                        <th>Clinical Significance</th>
+                    </tr>
+                    <tr>
+                        <td>-18% to -20%</td>
+                        <td>Normal</td>
+                        <td>Normal LV function</td>
+                    </tr>
+                    <tr>
+                        <td>-15% to -17%</td>
+                        <td>Borderline</td>
+                        <td>Mild dysfunction</td>
+                    </tr>
+                    <tr>
+                        <td>-10% to -14%</td>
+                        <td>Abnormal</td>
+                        <td>Moderate dysfunction</td>
+                    </tr>
+                    <tr style="background: #FFEBEE;">
+                        <td><strong><-10%</strong></td>
+                        <td><strong>Severely Abnormal</strong></td>
+                        <td><strong>Severe dysfunction - This patient</strong></td>
+                    </tr>
+                </table>
+                <p><strong>GLS -8.5% Indicates:</strong></p>
+                <ul>
+                    <li>Severely reduced global LV function</li>
+                    <li>Significant myocardial damage from anterior MI</li>
+                    <li>High-risk for adverse outcomes</li>
+                    <li>Likely correlates with reduced LVEF</li>
+                </ul>
+            </div>
+
+            <div class="question">Question 4.3: What additional clinical actions would you recommend based on this strain analysis?</div>
+            <div class="answer">
+                <strong>Comprehensive Management Plan:</strong>
+                <p><strong>1. Immediate Assessment:</strong></p>
+                <ul>
+                    <li><strong>Verify LVEF:</strong> GLS -8.5% suggests significantly reduced EF (likely <35%)</li>
+                    <li><strong>Check timing of MI:</strong> Acute vs chronic, revascularization status</li>
+                    <li><strong>Assess viability:</strong> Dobutamine echo or cardiac MRI with LGE</li>
+                    <li><strong>Review angiography:</strong> Determine if LAD revascularized, residual stenosis</li>
+                </ul>
+                <p><strong>2. Medical Optimization (GDMT):</strong></p>
+                <ul>
+                    <li><strong>Antiplatelet therapy:</strong> Aspirin + P2Y12 inhibitor (if post-MI <12 months)</li>
+                    <li><strong>High-intensity statin:</strong> Atorvastatin 80mg or rosuvastatin 40mg</li>
+                    <li><strong>ACE inhibitor/ARB or ARNI:</strong> Titrate to target doses</li>
+                    <li><strong>Beta-blocker:</strong> Carvedilol, metoprolol succinate, or bisoprolol</li>
+                    <li><strong>MRA:</strong> Spironolactone or eplerenone</li>
+                    <li><strong>SGLT2 inhibitor:</strong> Dapagliflozin or empagliflozin</li>
+                </ul>
+                <p><strong>3. Device Therapy Evaluation:</strong></p>
+                <ul>
+                    <li><strong>ICD Consideration:</strong>
+                        <ul>
+                            <li>If EF ≤35% and >40 days post-MI → ICD indicated</li>
+                            <li>Primary prevention of sudden cardiac death</li>
+                            <li>Class I indication per guidelines</li>
+                        </ul>
+                    </li>
+                    <li><strong>CRT Consideration:</strong>
+                        <ul>
+                            <li>If LBBB or QRS >150ms with symptoms → CRT-D</li>
+                            <li>Improves outcomes in selected patients</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p><strong>4. Viability Assessment:</strong></p>
+                <ul>
+                    <li><strong>Purpose:</strong> Determine if dysfunctional myocardium is viable (hibernating) vs scar</li>
+                    <li><strong>Methods:</strong>
+                        <ul>
+                            <li>Dobutamine stress echo (contractile reserve)</li>
+                            <li>Cardiac MRI with late gadolinium enhancement (gold standard)</li>
+                            <li>PET viability imaging</li>
+                        </ul>
+                    </li>
+                    <li><strong>Implications:</strong>
+                        <ul>
+                            <li>If viable → Consider revascularization</li>
+                            <li>If scar → Medical management + device therapy</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p><strong>5. Follow-up Monitoring:</strong></p>
+                <ul>
+                    <li><strong>Repeat echo:</strong> 3 months after MI to reassess EF</li>
+                    <li><strong>Serial strain analysis:</strong> Track remodeling, response to therapy</li>
+                    <li><strong>Clinical assessment:</strong> Symptoms, functional capacity</li>
+                    <li><strong>Biomarkers:</strong> BNP trends</li>
+                </ul>
+                <p><strong>6. Lifestyle and Risk Modification:</strong></p>
+                <ul>
+                    <li><strong>Cardiac rehabilitation:</strong> Structured exercise program</li>
+                    <li><strong>Smoking cessation:</strong> If applicable</li>
+                    <li><strong>Diabetes control:</strong> HbA1c <7%</li>
+                    <li><strong>BP control:</strong> Target <130/80 mmHg</li>
+                    <li><strong>Diet:</strong> Mediterranean or DASH diet</li>
+                </ul>
+                <div class="clinical-pearl">
+                    <strong>💡 Key Point:</strong> Severely reduced GLS (-8.5%) in post-MI patient indicates high-risk profile. Aggressive GDMT, device therapy evaluation, and close follow-up are essential. Strain analysis provides objective, reproducible assessment of regional and global function that complements visual wall motion assessment and guides prognosis.
+                </div>
+            </div>
+        </div>
+
+        <!-- KEY TAKEAWAYS -->
+        <div class="answer-section">
+            <h2 class="exercise-title">Key Takeaways & Clinical Pearls</h2>
+            
+            <div class="clinical-pearl">
+                <strong>🎯 Essential Concepts:</strong>
+                <ol style="line-height: 2;">
+                    <li><strong>AI EF calculation accuracy:</strong> Modern AI achieves >95% agreement with expert readers when image quality is good (score >8/10). Quality scores guide reliability.</li>
+                    <li><strong>Severe AS diagnosis:</strong> Concordant parameters (velocity ≥4.0 m/s, gradient ≥40 mmHg, AVA <1.0 cm²) provide definitive diagnosis. Symptomatic severe AS = intervention indicated.</li>
+                    <li><strong>View classification matters:</strong> Accurate view ID is foundation for automated analysis. Confidence <70% requires manual verification to prevent measurement errors.</li>
+                    <li><strong>GLS is powerful prognostic tool:</strong> GLS <-10% indicates severe dysfunction. GLS detects subclinical dysfunction before EF declines. Essential for post-MI risk stratification.</li>
+                    <li><strong>AI augments, doesn't replace:</strong> Quality scores, confidence thresholds, and clinical context guide when to verify AI findings. Responsible AI use requires human oversight.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <h3>Answer Key: Workbook 5.1 - Echocardiography AI</h3>
+        <p style="margin-top: 10px;">Module 2: Clinical Applications | Week 5</p>
+        <p style="margin-top: 15px;">📧 support@cardioailive.com | 📱 +1 (614) 967-8728</p>
+        <p style="margin-top: 30px; opacity: 0.7;">© 2024 Cardio AI Global Leadership Program</p>
+    </div>
+</body>
+</html>
